@@ -83,31 +83,64 @@ Natural Language Query
 ## Project Structure
 
 ```text
-NL-to-SQL-Compiler/
+NL-2-SQL-Compiler/
 │
-├── lexer/
-│   ├── tokenizer.py
-│   └── synonyms.py
+├── __pycache__/
+├── .pytest_cache/
 │
-├── parser/
-│   └── parser.py
-│
-├── semantic/
-│   ├── semantic_analyzer.py
-│   └── symbol_table.py
-│
-├── optimizer/
-│   └── optimizer.py
-│
-├── sql_generator/
+├── codegen/
+│   ├── __pycache__/
+│   ├── __init__.py
 │   └── sql_generator.py
 │
-├── database/
-│   └── student_data.db
+├── executor/
+│   └── __init__.py
 │
-├── schema.json
+├── history/
+│   ├── __pycache__/
+│   ├── __init__.py
+│   └── history_manager.py
+│
+├── lexer/
+│   ├── __pycache__/
+│   ├── __init__.py
+│   ├── synonyms.py
+│   └── tokenizer.py
+│
+├── optimizer/
+│   ├── __pycache__/
+│   ├── __init__.py
+│   └── optimizer.py
+│
+├── parser/
+│   ├── __pycache__/
+│   ├── __init__.py
+│   ├── grammar.py
+│   └── parse_tree.py
+│
+├── semantic/
+│   ├── __pycache__/
+│   ├── __init__.py
+│   ├── analyzer.py
+│   └── symbol_table.py
+│
+├── tests/
+│   ├── __pycache__/
+│   └── test_integration.py
+│
+├── utils/
+│   ├── __pycache__/
+│   ├── __init__.py
+│   ├── error_reporter.py
+│   └── errors.py
+│
+├── .gitignore
 ├── main.py
-└── README.md
+├── query_history.db
+├── README.md
+├── schema.json
+├── student_data.db
+└── TECHNICAL_WALKTHROUGH.md
 
 ```
 
