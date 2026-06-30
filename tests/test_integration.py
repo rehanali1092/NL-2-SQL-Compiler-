@@ -58,6 +58,8 @@ CASES = [
      "ALTER TABLE Students ADD Email VARCHAR(100);"),
     ("Remove column Semester from Students table",
      "ALTER TABLE Students DROP COLUMN Semester;"),
+    ("Remove column Phone from Students table",
+     "ALTER TABLE Students DROP COLUMN Phone;"),
     ("Rename column Name to FullName in Students table",
      "ALTER TABLE Students RENAME COLUMN Name TO FullName;"),
     ("Drop the Courses table",
