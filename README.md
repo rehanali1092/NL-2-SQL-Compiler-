@@ -256,7 +256,7 @@ WHERE Age < 18;
 ### Clone the Repository
 
 ```bash
-git https://github.com/rehanali1092/NL-2-SQL-Compiler-.git
+git https://github.com/rehanali1092/NL-2-SQL-Compiler.git
 cd NL-to-SQL-Compiler
 ```
 
