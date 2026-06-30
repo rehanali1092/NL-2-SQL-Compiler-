@@ -107,8 +107,8 @@ NL-to-SQL-Compiler/
 │
 ├── schema.json
 ├── main.py
-├── requirements.txt
 └── README.md
+
 ```
 
 ---
@@ -223,7 +223,7 @@ WHERE Age < 18;
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/NL-to-SQL-Compiler.git
+git https://github.com/rehanali1092/NL-2-SQL-Compiler-.git
 cd NL-to-SQL-Compiler
 ```
 
@@ -246,14 +246,6 @@ venv\Scripts\activate
 ```bash
 source venv/bin/activate
 ```
-
-### Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
----
 
 ## Running the Project
 
@@ -341,14 +333,14 @@ Current limitations include:
 
 ---
 
-## Contributors
+## Group Members
 
 * **Rehan Ali**
 * **Muhammad Yasir**
 
 ---
 
-## Supervisor
+## Instructor
 
 **Mr. Ramzan Shahid Khan**
 
