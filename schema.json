@@ -1,0 +1,21 @@
+{
+  "tables": {
+    "students": {
+      "columns": {
+        "studentid": "INT",
+        "name":      "VARCHAR",
+        "age":       "INT",
+        "cgpa":      "FLOAT",
+        "semester":  "INT"
+      },
+      "aliases": {
+        "grade":        "cgpa",
+        "gpa":          "cgpa",
+        "id":           "studentid",
+        "student name": "name",
+        "full name":    "name",
+        "student age":  "age"
+      }
+    }
+  }
+}
